@@ -1,0 +1,1733 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Design UI/UX - Portofolio Lengkap</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #6C63FF;
+            --secondary-color: #FF6584;
+            --dark-color: #333344;
+            --light-color: #F8F9FA;
+            --gray-color: #E9ECEF;
+            --text-color: #333333;
+            --text-light: #6C757D;
+            --success-color: #4CAF50;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+            --gradient-primary: linear-gradient(135deg, #6C63FF 0%, #8a84ff 100%);
+            --gradient-secondary: linear-gradient(135deg, #FF6584 0%, #ff8ba3 100%);
+            --gradient-dark: linear-gradient(135deg, #333344 0%, #444455 100%);
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-color);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: var(--dark-color);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: textGlow 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes textGlow {
+            0% {
+                filter: drop-shadow(0 0 2px rgba(108, 99, 255, 0.3));
+            }
+            100% {
+                filter: drop-shadow(0 0 5px rgba(108, 99, 255, 0.6));
+            }
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            position: relative;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 60px;
+            height: 4px;
+            background: var(--gradient-secondary);
+            border-radius: 2px;
+            animation: expandWidth 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes expandWidth {
+            0% {
+                width: 60px;
+            }
+            100% {
+                width: 80px;
+            }
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: var(--dark-color);
+        }
+
+        h4 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 5rem 0;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: 0.5s;
+        }
+
+        .btn:hover::before {
+            left: 100%;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(108, 99, 255, 0.3);
+        }
+
+        .btn-secondary {
+            background: var(--gradient-secondary);
+        }
+
+        /* Floating Animation */
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .float-animation {
+            animation: float 5s ease-in-out infinite;
+        }
+
+        /* Header */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+            position: relative;
+        }
+
+        .logo i {
+            margin-right: 10px;
+            font-size: 2rem;
+            animation: rotate 10s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 2.5rem;
+            position: relative;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-links a::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::before {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--dark-color);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-btn:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding-top: 10rem;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%236C63FF' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            animation: moveBackground 20s linear infinite;
+        }
+
+        @keyframes moveBackground {
+            0% {
+                transform: translate(0, 0);
+            }
+            100% {
+                transform: translate(50px, 50px);
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .hero-text {
+            flex: 1;
+            padding-right: 2rem;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-text p {
+            font-size: 1.3rem;
+            color: var(--text-light);
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+            animation: fadeInRight 1s ease-out 0.3s both;
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .hero-image img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 15px 30px rgba(108, 99, 255, 0.2);
+        }
+
+        /* About Section */
+        .about {
+            background-color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(108, 99, 255, 0.1) 0%, rgba(108, 99, 255, 0) 70%);
+            border-radius: 50%;
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 0.7;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.4;
+            }
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .about-text {
+            flex: 1;
+            padding-right: 3rem;
+        }
+
+        .about-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .about-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .about-image img:hover {
+            transform: rotate(1deg) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Team Section */
+        .team {
+            background-color: var(--gray-color);
+            position: relative;
+        }
+
+        .team-members {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .team-member {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-member::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-primary);
+        }
+
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .team-member img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1.5rem;
+            border: 5px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        var(--gradient-primary) border-box;
+            transition: var(--transition);
+        }
+
+        .team-member:hover img {
+            transform: scale(1.05);
+        }
+
+        .team-member h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        .team-member p {
+            color: var(--text-light);
+        }
+
+        /* 10 Hal Section */
+        .hal-section {
+            background-color: white;
+            position: relative;
+        }
+
+        .hal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .hal-card {
+            background-color: var(--gray-color);
+            border-radius: 10px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid transparent;
+        }
+
+        .hal-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-primary);
+            opacity: 0;
+            transition: var(--transition);
+            z-index: 1;
+        }
+
+        .hal-card:hover::before {
+            opacity: 1;
+        }
+
+        .hal-card > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hal-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(108, 99, 255, 0.2);
+            border-color: var(--primary-color);
+        }
+
+        .hal-card:hover h4,
+        .hal-card:hover p,
+        .hal-card:hover .hal-icon {
+            color: white;
+        }
+
+        .hal-number {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .hal-card:hover .hal-number {
+            background: white;
+            color: var(--primary-color);
+            transform: scale(1.1);
+        }
+
+        .hal-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .hal-card h4 {
+            margin-bottom: 1rem;
+            color: var(--dark-color);
+            transition: var(--transition);
+        }
+
+        /* Process Section */
+        .process {
+            background-color: var(--gray-color);
+            position: relative;
+        }
+
+        .process-steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 3rem;
+            position: relative;
+        }
+
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--gradient-primary);
+            z-index: 1;
+        }
+
+        .process-step {
+            flex: 1;
+            min-width: 250px;
+            max-width: 300px;
+            text-align: center;
+            padding: 2rem;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            position: relative;
+            transition: var(--transition);
+            z-index: 2;
+        }
+
+        .process-step:hover {
+            transform: translateY(-5px);
+            background: var(--gradient-primary);
+            color: white;
+        }
+
+        .process-step:hover h4,
+        .process-step:hover p {
+            color: white;
+        }
+
+        .step-number {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            z-index: 3;
+            box-shadow: 0 0 0 5px var(--gray-color);
+        }
+
+        /* Portfolio Section */
+        .portfolio {
+            background-color: white;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .portfolio-item {
+            background-color: var(--gray-color);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .portfolio-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .portfolio-item:hover .portfolio-img {
+            transform: scale(1.05);
+        }
+
+        .portfolio-content {
+            padding: 1.5rem;
+            position: relative;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            background-color: var(--gray-color);
+        }
+
+        .pricing-plans {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .pricing-plan {
+            flex: 1;
+            min-width: 280px;
+            max-width: 350px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 2.5rem 2rem;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            position: relative;
+        }
+
+        .pricing-plan:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+            box-shadow: 0 15px 30px rgba(108, 99, 255, 0.15);
+        }
+
+        .pricing-plan.popular {
+            border-color: var(--primary-color);
+            position: relative;
+            transform: scale(1.05);
+            animation: popularPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes popularPulse {
+            0%, 100% {
+                box-shadow: 0 5px 15px rgba(108, 99, 255, 0.1);
+            }
+            50% {
+                box-shadow: 0 10px 25px rgba(108, 99, 255, 0.2);
+            }
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient-secondary);
+            color: white;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 700;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 1.5rem 0;
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: var(--text-light);
+        }
+
+        .pricing-features {
+            list-style: none;
+            text-align: left;
+            margin: 2rem 0;
+        }
+
+        .pricing-features li {
+            margin-bottom: 0.8rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .pricing-features li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success-color);
+            font-weight: bold;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background-color: white;
+            position: relative;
+        }
+
+        .testimonials::before {
+            content: '"';
+            position: absolute;
+            top: 50px;
+            right: 50px;
+            font-size: 10rem;
+            color: rgba(108, 99, 255, 0.05);
+            font-family: serif;
+            z-index: 0;
+        }
+
+        .testimonials-slider {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            margin-top: 2rem;
+            background: var(--gradient-primary);
+        }
+
+        .testimonial-slide {
+            display: none;
+            padding: 3rem;
+            text-align: center;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .testimonial-slide.active {
+            display: block;
+        }
+
+        .testimonial-content {
+            font-size: 1.2rem;
+            font-style: italic;
+            margin-bottom: 2rem;
+            color: white;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .testimonial-author img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 1rem;
+            object-fit: cover;
+            border: 3px solid white;
+        }
+
+        .slider-controls {
+            display: flex;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .slider-btn {
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .slider-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+        }
+
+        /* CTA Section */
+        .cta {
+            background: var(--gradient-primary);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -20%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+            border-radius: 50%;
+            animation: pulse 6s ease-in-out infinite;
+        }
+
+        .cta::after {
+            content: '';
+            position: absolute;
+            bottom: -50%;
+            right: -20%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+            border-radius: 50%;
+            animation: pulse 8s ease-in-out infinite reverse;
+        }
+
+        .cta h2, .cta h3, .cta p {
+            color: white;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta h2::after {
+            background-color: white;
+        }
+
+        .cta .btn {
+            background-color: white;
+            color: var(--primary-color);
+            margin-top: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta .btn:hover {
+            background: var(--gradient-secondary);
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--gradient-dark);
+            color: white;
+            padding: 3rem 0;
+            position: relative;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-logo {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: #cccccc;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-color);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Particle Background */
+        .particles-container {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: particleMove 15s linear infinite;
+        }
+
+        @keyframes particleMove {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .hero-content, .about-content {
+                flex-direction: column;
+            }
+
+            .hero-text, .about-text {
+                padding-right: 0;
+                margin-bottom: 3rem;
+                text-align: center;
+            }
+
+            .pricing-plan.popular {
+                transform: scale(1);
+            }
+
+            .process-steps::before {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: rgba(255, 255, 255, 0.98);
+                backdrop-filter: blur(10px);
+                flex-direction: column;
+                padding: 1rem 0;
+                box-shadow: var(--shadow);
+                z-index: 1000;
+            }
+
+            .nav-links.active {
+                display: flex;
+                animation: slideDown 0.3s ease-out;
+            }
+
+            @keyframes slideDown {
+                from {
+                    opacity: 0;
+                    transform: translateY(-10px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            .nav-links li {
+                margin: 0;
+                text-align: center;
+                padding: 1rem 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .process-steps {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .process-step {
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            section {
+                padding: 3rem 0;
+            }
+
+            .btn {
+                padding: 10px 24px;
+                font-size: 1rem;
+            }
+
+            .hal-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-paint-brush"></i> UI/UX Pro
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#team">Tim Kami</a></li>
+                    <li><a href="#hal">10 Hal UI/UX</a></li>
+                    <li><a href="#process">Proses</a></li>
+                    <li><a href="#portfolio">Portofolio</a></li>
+                    <li><a href="#pricing">Harga</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="particles-container" id="particles"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Jasa Design UI/UX Profesional</h1>
+                    <p>Meningkatkan Pengalaman Pengguna dan Konversi Bisnis Anda</p>
+                    <p>Kami menyediakan solusi UI/UX terbaik untuk website, aplikasi mobile, dan produk digital lainnya dengan fokus pada pengalaman pengguna yang optimal.</p>
+                    <a href="#hal" class="btn">Jelajahi Layanan Kami</a>
+                </div>
+                <div class="hero-image float-animation">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80" alt="UI/UX Design">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tentang Jasa Kami</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Mengapa UI/UX Penting untuk Bisnis Anda?</h3>
+                    <p>UI/UX yang baik bukan hanya tentang estetika, tetapi tentang menciptakan pengalaman pengguna yang memudahkan, menyenangkan, dan mendorong konversi.</p>
+                    
+                    <h3>Apa yang Kami Tawarkan?</h3>
+                    <p>Kami menawarkan layanan desain UI/UX lengkap mulai dari riset pengguna, wireframing, prototyping, hingga desain visual dan testing. Tim kami terdiri dari para ahli dengan pengalaman di berbagai industri.</p>
+                    
+                    <h3>Hasil yang Dapat Anda Harapkan</h3>
+                    <p>Dengan layanan kami, Anda dapat mengharapkan peningkatan engagement pengguna, penurunan bounce rate, peningkatan konversi, dan pengalaman pengguna yang lebih baik secara keseluruhan.</p>
+                    
+                    <a href="#contact" class="btn btn-secondary">Konsultasi Gratis</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="UI/UX Design Process">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tim Kami</h2>
+            </div>
+            <div class="team-members">
+                <div class="team-member">
+                    <h4>Amar Syarif Ar Rayyan</h4>
+                    <p>NIM: 05</p>
+                </div>
+                <div class="team-member">
+                    <h4>Rafa Dzaki Jumayyil</h4>
+                    <p>NIM: 29</p>
+                </div>
+                <div class="team-member">
+                    <h4>Syahwal Arya Saputra</h4>
+                    <p>NIM: 34</p>
+                </div>
+                <div class="team-member">
+                    <h4>Taufik Ilham Pamungkas</h4>
+                    <p>NIM: 36</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10 Hal UI/UX Section -->
+    <section class="hal-section" id="hal">
+        <div class="container">
+            <div class="section-title">
+                <h2>10 Hal Utama dalam Jasa Design UI/UX</h2>
+                <p>Inilah yang membuat layanan kami berbeda dan efektif</p>
+            </div>
+            <div class="hal-grid">
+                <div class="hal-card">
+                    <div class="hal-number">1</div>
+                    <div class="hal-icon"><i class="fas fa-search"></i></div>
+                    <h4>User Research Mendalam</h4>
+                    <p>Analisis perilaku, kebutuhan, dan ekspektasi pengguna target melalui berbagai metode riset seperti wawancara, survei, dan usability testing.</p>
+                </div>
+                <div class="hal-card">
+                    <div class="hal-number">2</div>
+                    <div class="hal-icon"><i class="fas fa-sitemap"></i></div>
+                    <h4>Information Architecture</h4>
+                    <p>Struktur informasi yang logis dan intuitif untuk memudahkan navigasi pengguna dalam menggunakan produk digital Anda.</p>
+                </div>
+                <div class="hal-card">
+                    <div class="hal-number">3</div>
+                    <div class="hal-icon"><i class="fas fa-pencil-ruler"></i></div>
+                    <h4>Wireframing & Prototyping</h4>
+                    <p>Pembuatan kerangka dasar dan prototipe interaktif untuk menguji alur dan fungsionalitas sebelum masuk ke tahap visual design.</p>
+                </div>
+                <div class="hal-card">
+                    <div class="hal-number">4</div>
+                    <div class="hal-icon"><i class="fas fa-palette"></i></div>
+                    <h4>Visual Design yang Menarik</h4>
+                    <p>Kombinasi warna, tipografi, dan elemen visual yang tidak hanya estetis tetapi juga mendukung tujuan fungsional produk.</p>
+                </div>
+                <div class="hal-card">
+                    <div class="hal-number">5</div>
+                    <div class="hal-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h4>Responsive & Adaptive Design</h4>
+                    <p>Desain yang optimal di semua perangkat (desktop, tablet, mobile) dengan memperhatikan perbedaan interaksi di setiap platform.</p>
+                </div>
+                <div class="hal-card">
+                    <div class="hal-number">6</div>
+                    <div class="hal-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    <h4>Usability & Accessibility</h4>
+                    <p>Memastikan produk mudah digunakan oleh semua orang, termasuk penyandang disabilitas, sesuai dengan standar aksesibilitas (WCAG).</p>
+                </div>
+                <div class="hal-card">
+                    <div class="hal-number">7</div>
+                    <div class="hal-icon"><i class="fas fa-chart-line"></i></div>
+                    <h4>UI untuk Konversi & Bisnis</h4>
+                    <p>Desain yang tidak hanya menarik tetapi juga mendorong tindakan yang diinginkan (CTA, pembelian, pendaftaran, dll).</p>
+                </div>
+                <div class="hal-card">
+                    <div class="hal-number">8</div>
+                    <div class="hal-icon"><i class="fas fa-users"></i></div>
+                    <h4>User Testing & Iterasi</h4>
+                    <p>Pengujian dengan pengguna nyata dan perbaikan berkelanjutan berdasarkan feedback untuk meningkatkan kualitas produk.</p>
+                </div>
+                <div class="hal-card">
+                    <div class="hal-number">9</div>
+                    <div class="hal-icon"><i class="fas fa-file-alt"></i></div>
+                    <h4>Design System & Dokumentasi</h4>
+                    <p>Pembuatan sistem desain yang konsisten dan dokumentasi lengkap untuk memudahkan pengembangan dan maintenance.</p>
+                </div>
+                <div class="hal-card">
+                    <div class="hal-number">10</div>
+                    <div class="hal-icon"><i class="fas fa-handshake"></i></div>
+                    <h4>Collaboration & Support</h4>
+                    <p>Kerja sama erat dengan tim Anda dan dukungan pasca-launch untuk memastikan keberhasilan implementasi desain.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-title">
+                <h2>Proses Kerja Kami</h2>
+                <p>Langkah-langkah sistematis untuk hasil terbaik</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h4>Discovery & Research</h4>
+                    <p>Memahami bisnis, tujuan, dan pengguna target melalui riset mendalam.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h4>Strategy & Planning</h4>
+                    <p>Mengembangkan strategi UI/UX berdasarkan data riset dan tujuan bisnis.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h4>Wireframing</h4>
+                    <p>Membuat kerangka struktur dan alur pengguna untuk produk digital.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h4>Visual Design</h4>
+                    <p>Mengaplikasikan elemen visual, warna, dan tipografi pada wireframe.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <h4>Prototyping & Testing</h4>
+                    <p>Membuat prototipe interaktif dan melakukan pengujian dengan pengguna.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <h4>Delivery & Support</h4>
+                    <p>Menyerahkan hasil akhir dan memberikan dukungan implementasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Portofolio Kami</h2>
+                <p>Beberapa project UI/UX yang telah kami kerjakan</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1115&q=80" alt="E-commerce UI/UX" class="portfolio-img">
+                    <div class="portfolio-content">
+                        <h4>E-commerce Platform</h4>
+                        <p>Redesign UI/UX platform e-commerce dengan peningkatan konversi 45% dan pengurangan cart abandonment 30%.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Fintech App" class="portfolio-img">
+                    <div class="portfolio-content">
+                        <h4>Fintech Mobile App</h4>
+                        <p>Desain UI/UX aplikasi keuangan mobile dengan fokus pada keamanan, kemudahan penggunaan, dan pengalaman transaksi yang lancar.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Healthcare Dashboard" class="portfolio-img">
+                    <div class="portfolio-content">
+                        <h4>Healthcare Dashboard</h4>
+                        <p>Dashboard untuk aplikasi kesehatan dengan visualisasi data kompleks yang mudah dipahami oleh pengguna non-teknis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Paket Harga</h2>
+                <p>Pilih paket yang sesuai dengan kebutuhan Anda</p>
+            </div>
+            <div class="pricing-plans">
+                <div class="pricing-plan">
+                    <h4>Paket Dasar</h4>
+                    <div class="price">Rp 5jt<span>/project</span></div>
+                    <ul class="pricing-features">
+                        <li>Analisis kebutuhan dasar</li>
+                        <li>Wireframing untuk 5 halaman utama</li>
+                        <li>Desain UI untuk 3 halaman</li>
+                        <li>Revisi 2x</li>
+                        <li>Dukungan 1 bulan</li>
+                    </ul>
+                    <a href="#contact" class="btn">Pilih Paket</a>
+                </div>
+                <div class="pricing-plan popular">
+                    <div class="popular-badge">Paling Populer</div>
+                    <h4>Paket Professional</h4>
+                    <div class="price">Rp 15jt<span>/project</span></div>
+                    <ul class="pricing-features">
+                        <li>User research lengkap</li>
+                        <li>Wireframing untuk semua halaman</li>
+                        <li>Desain UI lengkap</li>
+                        <li>Prototype interaktif</li>
+                        <li>Usability testing</li>
+                        <li>Revisi 5x</li>
+                        <li>Dukungan 3 bulan</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Pilih Paket</a>
+                </div>
+                <div class="pricing-plan">
+                    <h4>Paket Enterprise</h4>
+                    <div class="price">Rp 30jt<span>/project</span></div>
+                    <ul class="pricing-features">
+                        <li>Semua fitur paket Professional</li>
+                        <li>Design system lengkap</li>
+                        <li>A/B testing & optimization</li>
+                        <li>Analytics integration</li>
+                        <li>Tim khusus project</li>
+                        <li>Revisi unlimited</li>
+                        <li>Dukungan 6 bulan</li>
+                    </ul>
+                    <a href="#contact" class="btn">Pilih Paket</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Apa Kata Klien Kami</h2>
+                <p>Testimoni dari berbagai perusahaan yang telah menggunakan jasa kami</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-content">
+                        "Berkat jasa UI/UX dari tim ini, website kami mengalami peningkatan konversi sebesar 60% dalam waktu 3 bulan. Desain yang tidak hanya cantik tetapi juga sangat fungsional."
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Client 1">
+                        <div>
+                            <h4>Sarah Wijaya</h4>
+                            <p>CEO, TechSolutions Inc.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        "Proses kerja yang sangat profesional dan hasil yang超出预期 (melebihi ekspektasi). Aplikasi mobile kami sekarang memiliki rating 4.8 di app store setelah redesign UI/UX."
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Client 2">
+                        <div>
+                            <h4>Budi Santoso</h4>
+                            <p>Product Manager, Finova App</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        "Tim ini benar-benar memahami kebutuhan pengguna kami. Desain yang mereka buat tidak hanya estetis tetapi juga sangat intuitif. Pengguna kami memberikan feedback yang sangat positif."
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/67.jpg" alt="Client 3">
+                        <div>
+                            <h4>Maya Indah</h4>
+                            <p>CTO, HealthTech Indonesia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn" id="prevTestimonial">Sebelumnya</button>
+                <button class="slider-btn" id="nextTestimonial">Selanjutnya</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Siap Tingkatkan UI/UX Produk Anda?</h2>
+                <p>Konsultasikan kebutuhan desain UI/UX Anda dengan tim ahli kami</p>
+            </div>
+            <div style="text-align: center; position: relative; z-index: 1;">
+                <h3>Jadwalkan Konsultasi Gratis</h3>
+                <p>Diskusikan project Anda dan dapatkan proposal lengkap tanpa biaya</p>
+                <div style="margin-top: 2rem;">
+                    <a href="mailto:rafa@gmail.com" class="btn" style="margin-right: 1rem;">
+                        <i class="fas fa-envelope"></i> Email Kami
+                    </a>
+                    <a href="tel:+62 857-1916-5990" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i> Telepon/WhatsApp
+                    </a>
+                </div>
+                <div style="margin-top: 3rem; background-color: rgba(255,255,255,0.1); padding: 2rem; border-radius: 10px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                    <h4>Mengapa Memilih Kami?</h4>
+                    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; margin-top: 1.5rem;">
+                        <div style="text-align: center; flex: 1; min-width: 150px;">
+                            <i class="fas fa-clock" style="font-size: 2rem; margin-bottom: 0.5rem;"></i>
+                            <p>Proses Cepat</p>
+                        </div>
+                        <div style="text-align: center; flex: 1; min-width: 150px;">
+                            <i class="fas fa-medal" style="font-size: 2rem; margin-bottom: 0.5rem;"></i>
+                            <p>Kualitas Terjamin</p>
+                        </div>
+                        <div style="text-align: center; flex: 1; min-width: 150px;">
+                            <i class="fas fa-headset" style="font-size: 2rem; margin-bottom: 0.5rem;"></i>
+                            <p>Support Lengkap</p>
+                        </div>
+                        <div style="text-align: center; flex: 1; min-width: 150px;">
+                            <i class="fas fa-chart-line" style="font-size: 2rem; margin-bottom: 0.5rem;"></i>
+                            <p>Hasil Terukur</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo" style="color: white; font-size: 1.8rem;">
+                        <i class="fas fa-paint-brush"></i> UI/UX Pro
+                    </a>
+                    <p style="margin-top: 1rem; color: #cccccc;">Spesialis jasa design UI/UX untuk website, aplikasi mobile, dan produk digital lainnya. Meningkatkan pengalaman pengguna dan konversi bisnis Anda.</p>
+                    <div style="margin-top: 1.5rem;">
+                        <a href="#" style="color: #cccccc; margin-right: 1rem; font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: #cccccc; margin-right: 1rem; font-size: 1.2rem;"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" style="color: #cccccc; margin-right: 1rem; font-size: 1.2rem;"><i class="fab fa-dribbble"></i></a>
+                        <a href="#" style="color: #cccccc; font-size: 1.2rem;"><i class="fab fa-behance"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Layanan Kami</h4>
+                    <ul>
+                        <li><a href="#hal">UI/UX Design</a></li>
+                        <li><a href="#hal">User Research</a></li>
+                        <li><a href="#hal">Wireframing & Prototyping</a></li>
+                        <li><a href="#hal">Usability Testing</a></li>
+                        <li><a href="#hal">Design System</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Kontak Kami</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> rafa@gmail.com/li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px;"></i> +62 857-1916-5990</li>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Jl Bambu Hitam, Bambu Apus, Cipayung</li>
+                        <li><i class="fas fa-clock" style="margin-right: 10px;"></i> Senin-Jumat, 00:00-24:00 WIB</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 UI/UX Pro. Semua hak dilindungi undang-undang.</p>
+                <p style="color: #aaaaaa; margin-top: 0.5rem;">Dibuat oleh tim RPL: Amar Syarif Ar Rayyan (05), Rafa Dzaki Jumayyil (29), Syahwal Arya Saputra (34), Taufik Ilham Pamungkas (36)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Testimonials Slider
+        const testimonialSlides = document.querySelectorAll('.testimonial-slide');
+        const prevTestimonialBtn = document.getElementById('prevTestimonial');
+        const nextTestimonialBtn = document.getElementById('nextTestimonial');
+        let currentTestimonialSlide = 0;
+
+        function showTestimonialSlide(index) {
+            testimonialSlides.forEach(slide => {
+                slide.classList.remove('active');
+            });
+            
+            testimonialSlides[index].classList.add('active');
+            currentTestimonialSlide = index;
+        }
+
+        nextTestimonialBtn.addEventListener('click', () => {
+            let nextIndex = currentTestimonialSlide + 1;
+            if (nextIndex >= testimonialSlides.length) {
+                nextIndex = 0;
+            }
+            showTestimonialSlide(nextIndex);
+        });
+
+        prevTestimonialBtn.addEventListener('click', () => {
+            let prevIndex = currentTestimonialSlide - 1;
+            if (prevIndex < 0) {
+                prevIndex = testimonialSlides.length - 1;
+            }
+            showTestimonialSlide(prevIndex);
+        });
+
+        // Auto slide change for testimonials
+        setInterval(() => {
+            let nextIndex = currentTestimonialSlide + 1;
+            if (nextIndex >= testimonialSlides.length) {
+                nextIndex = 0;
+            }
+            showTestimonialSlide(nextIndex);
+        }, 7000);
+
+        // Add scroll effect to navbar
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.15)';
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.1)';
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+
+        // Particle Background Animation
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Random size between 3px and 8px
+                const size = Math.random() * 5 + 3;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Random position
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // Random animation delay
+                particle.style.animationDelay = `${Math.random() * 15}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Create particles when page loads
+        window.addEventListener('load', createParticles);
+
+        // Add animation to elements when they come into view
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    
+                    // Add floating animation to specific elements
+                    if (entry.target.classList.contains('hal-card') || entry.target.classList.contains('team-member')) {
+                        entry.target.classList.add('float-animation');
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements to animate
+        document.querySelectorAll('.team-member, .hal-card, .process-step, .portfolio-item, .pricing-plan').forEach(element => {
+            element.style.opacity = '0';
+            element.style.transform = 'translateY(20px)';
+            element.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(element);
+        });
+
+        // Add hover effect to buttons
+        document.querySelectorAll('.btn').forEach(button => {
+            button.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-3px)';
+            });
+            
+            button.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>
